@@ -1,0 +1,245 @@
+.page {
+  min-height: 100vh;
+  background: var(--bg-studio);
+  color: var(--text-primary);
+  padding: calc(var(--header-height) + 32px) 28px calc(var(--ticker-height) + 48px);
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid rgba(17, 17, 17, 0.16);
+  padding-bottom: 14px;
+  margin-bottom: 24px;
+}
+
+.heading {
+  font-family: var(--font-archivo), sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.backLink {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.empty {
+  padding: 64px 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.emptyText {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #555555;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 88px 1fr auto auto;
+  gap: 20px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(17, 17, 17, 0.15);
+  padding: 14px 18px;
+}
+
+.thumb {
+  width: 88px;
+  height: 96px;
+  background: #f7f7f5;
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.thumbImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.thumbSwatch {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(17, 17, 17, 0.25);
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.itemName {
+  font-family: var(--font-archivo), sans-serif;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.itemMeta {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #555555;
+}
+
+.qtyControls {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(17, 17, 17, 0.25);
+  background: #ffffff;
+}
+
+.qtyBtn {
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+}
+
+.qtyVal {
+  width: 32px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.priceCol {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.subtotal {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.removeBtn {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #666666;
+}
+
+.removeBtn:hover {
+  color: #111111;
+  text-decoration: underline;
+}
+
+.summary {
+  margin-top: 28px;
+  border-top: 1px solid rgba(17, 17, 17, 0.2);
+  padding-top: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.totalRow {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+}
+
+.totalLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.totalAmount {
+  font-family: var(--font-archivo), sans-serif;
+  font-size: 22px;
+}
+
+.checkoutBtn {
+  height: 44px;
+  padding: 0 36px;
+  background: #111111;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.checkoutBtn:hover {
+  opacity: 0.88;
+}
+
+.checkoutNote {
+  background: #39FF14;
+  color: #111111;
+  border: 1px solid #111111;
+  padding: 10px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: calc(var(--header-height) + 20px) 16px calc(var(--ticker-height) + 36px);
+  }
+
+  .row {
+    grid-template-columns: 72px 1fr;
+    gap: 12px;
+  }
+
+  .thumb {
+    width: 72px;
+    height: 80px;
+  }
+
+  .priceCol {
+    grid-column: 2;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .summary {
+    align-items: stretch;
+  }
+
+  .totalRow {
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "wardrobe-3d",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.114.3",
+    "@react-three/fiber": "^8.17.10",
+    "gsap": "^3.12.5",
+    "next": "^14.2.21",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@imgly/background-removal-node": "^1.4.5",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.21",
+    "sharp": "^0.35.6"
+  }
+}

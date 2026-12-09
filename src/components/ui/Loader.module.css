@@ -1,0 +1,50 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #EDEDED;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+.brand {
+  font-family: var(--font-archivo), sans-serif;
+  font-size: 22px;
+  letter-spacing: -0.04em;
+  color: var(--accent-neon);
+  text-shadow:
+    -1px -1px 0 #111111,
+     1px -1px 0 #111111,
+    -1px  1px 0 #111111,
+     1px  1px 0 #111111;
+}
+
+.barTrack {
+  width: 160px;
+  height: 2px;
+  background: rgba(17, 17, 17, 0.14);
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  background: #111111;
+  transition: width 0.25s ease;
+}
+
+.label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #555555;
+}

@@ -1,0 +1,103 @@
+{
+  "generatedAt": "2026-12-09T09:04:54.041Z",
+  "processedCount": 6,
+  "failedCount": 0,
+  "productsWithoutBack": [
+    "ribbed-star-knit-shirt",
+    "denim-half-zip-jacket",
+    "sacred-art-layered-polo",
+    "washed-half-zip-hoodie"
+  ],
+  "assets": [
+    {
+      "rawFile": "raw/photo-01.jpg",
+      "productId": "ribbed-star-knit-shirt",
+      "productName": "CREAM RIBBED KNIT SHIRT",
+      "type": "shirt",
+      "color": "cream",
+      "side": "front",
+      "hex": "#EBE4D8",
+      "png": "/garments/ribbed-star-knit-shirt-cream-front.png",
+      "webp": "/garments/ribbed-star-knit-shirt-cream-front.webp",
+      "width": 2048,
+      "height": 1913,
+      "aspectRatio": 1.0706,
+      "necklineTopRatio": 0.0537
+    },
+    {
+      "rawFile": "raw/photo-02.jpg",
+      "productId": "denim-half-zip-jacket",
+      "productName": "FOREST DENIM HALF-ZIP JACKET",
+      "type": "jacket",
+      "color": "forest",
+      "side": "front",
+      "hex": "#243536",
+      "png": "/garments/denim-half-zip-jacket-forest-front.png",
+      "webp": "/garments/denim-half-zip-jacket-forest-front.webp",
+      "width": 2048,
+      "height": 2014,
+      "aspectRatio": 1.0169,
+      "necklineTopRatio": 0.0726
+    },
+    {
+      "rawFile": "raw/photo-03.jpg",
+      "productId": "sacred-art-layered-polo",
+      "productName": "BLACK LAYERED POLO SHIRT",
+      "type": "shirt",
+      "color": "black",
+      "side": "front",
+      "hex": "#101010",
+      "png": "/garments/sacred-art-layered-polo-black-front.png",
+      "webp": "/garments/sacred-art-layered-polo-black-front.webp",
+      "width": 2048,
+      "height": 1986,
+      "aspectRatio": 1.0312,
+      "necklineTopRatio": 0.0718
+    },
+    {
+      "rawFile": "raw/photo-04.jpg",
+      "productId": "denim-half-zip-jacket",
+      "productName": "INDIGO DENIM HALF-ZIP JACKET",
+      "type": "jacket",
+      "color": "indigo",
+      "side": "front",
+      "hex": "#374357",
+      "png": "/garments/denim-half-zip-jacket-indigo-front.png",
+      "webp": "/garments/denim-half-zip-jacket-indigo-front.webp",
+      "width": 2048,
+      "height": 2005,
+      "aspectRatio": 1.0214,
+      "necklineTopRatio": 0.0705
+    },
+    {
+      "rawFile": "raw/photo-05.jpg",
+      "productId": "washed-half-zip-hoodie",
+      "productName": "SAGE HALF-ZIP HOODIE",
+      "type": "hoodie",
+      "color": "sage",
+      "side": "front",
+      "hex": "#A6A99C",
+      "png": "/garments/washed-half-zip-hoodie-sage-front.png",
+      "webp": "/garments/washed-half-zip-hoodie-sage-front.webp",
+      "width": 2048,
+      "height": 2001,
+      "aspectRatio": 1.0235,
+      "necklineTopRatio": 0.0595
+    },
+    {
+      "rawFile": "raw/photo-06.jpg",
+      "productId": "sacred-art-layered-polo",
+      "productName": "GREY LAYERED POLO SHIRT",
+      "type": "shirt",
+      "color": "grey",
+      "side": "front",
+      "hex": "#D8D7D6",
+      "png": "/garments/sacred-art-layered-polo-grey-front.png",
+      "webp": "/garments/sacred-art-layered-polo-grey-front.webp",
+      "width": 2037,
+      "height": 2048,
+      "aspectRatio": 0.9946,
+      "necklineTopRatio": 0.1029
+    }
+  ]
+}

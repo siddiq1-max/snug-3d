@@ -1,0 +1,109 @@
+.container {
+  position: fixed;
+  top: 44%;
+  right: max(12vw, 110px);
+  transform: translateY(-50%);
+  z-index: 33;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.tagBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+  opacity: 0.72;
+}
+
+.tagBtn:hover {
+  transform: translateY(-3px);
+  opacity: 1;
+}
+
+.tagActive {
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+.hook {
+  width: 12px;
+  height: 16px;
+  border: 1.5px solid #555555;
+  border-bottom: none;
+  border-radius: 10px 10px 0 0;
+  position: relative;
+}
+
+.hook::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 5px;
+  background: #555555;
+}
+
+.card {
+  width: 44px;
+  height: 58px;
+  border-radius: 3px;
+  border: 1px solid rgba(17, 17, 17, 0.25);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 5px 3px;
+  position: relative;
+}
+
+.tagActive .card {
+  border: 2px solid #111111;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.dotBadge {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #39FF14;
+  border: 1px solid #111111;
+}
+
+.colorLabel {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #222222;
+}
+
+/* Below 768px: ColorTags move below the garment */
+@media (max-width: 768px) {
+  .container {
+    top: auto;
+    right: auto;
+    left: 50%;
+    bottom: 152px;
+    transform: translateX(-50%);
+    gap: 10px;
+  }
+
+  .hook {
+    display: none;
+  }
+
+  .card {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+  }
+}

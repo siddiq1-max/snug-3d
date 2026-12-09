@@ -1,0 +1,120 @@
+.wrapper {
+  position: fixed;
+  left: 50%;
+  bottom: 46px;
+  transform: translateX(-50%);
+  z-index: 32;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+  pointer-events: none;
+  width: min(92vw, 540px);
+}
+
+.interactive {
+  pointer-events: auto;
+}
+
+.hoverMeta {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #333333;
+}
+
+.zoomTitle {
+  font-family: var(--font-archivo), sans-serif;
+  font-size: 17px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #111111;
+  line-height: 1.15;
+}
+
+.controlsRow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggleGroup {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid #111111;
+  background: rgba(237, 237, 237, 0.9);
+  padding: 2px;
+}
+
+.toggleBtn {
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #444444;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.toggleActive {
+  background: #111111;
+  color: #ffffff;
+}
+
+.toggleDisabled {
+  opacity: 0.35;
+  color: #888888;
+  cursor: not-allowed;
+}
+
+.mobileDots {
+  display: none;
+  gap: 6px;
+  align-items: center;
+  pointer-events: auto;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(17, 17, 17, 0.22);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.dotActive {
+  background: #111111;
+  transform: scale(1.25);
+}
+
+.swipeHint {
+  display: none;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #666666;
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    bottom: 40px;
+    gap: 8px;
+  }
+
+  .zoomTitle {
+    font-size: 14px;
+  }
+
+  .mobileDots {
+    display: flex;
+  }
+
+  .swipeHint {
+    display: block;
+  }
+}
