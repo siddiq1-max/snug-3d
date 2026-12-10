@@ -3,10 +3,14 @@ node_modules/
 .pnp
 .pnp.js
 
-# Next.js build output
+# Build outputs
 .next/
 out/
 build/
+dist/
+
+# Vercel
+.vercel/
 
 # Logs & OS files
 *.log
@@ -14,12 +18,10 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Local environment files
+# Environment files
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*
+!.env.example
 
 # Temporary processing artifacts
 public/garments/.__*
