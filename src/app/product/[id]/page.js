@@ -68,7 +68,7 @@ function ProductViewer({ product, variant }) {
   );
 }
 
-export default function ProductDetailPage() {
+function ProductDetailContent() {
   const params = useParams();
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -296,5 +296,13 @@ export default function ProductDetailPage() {
 
       <Ticker />
     </main>
+  );
+}
+
+export default function ProductDetailPage() {
+  return (
+    <Suspense fallback={null}>
+      <ProductDetailContent />
+    </Suspense>
   );
 }
