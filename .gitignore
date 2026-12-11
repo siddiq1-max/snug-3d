@@ -25,3 +25,6 @@ Thumbs.db
 
 # Temporary processing artifacts
 public/garments/.__*
+
+.vercel
+.env*
